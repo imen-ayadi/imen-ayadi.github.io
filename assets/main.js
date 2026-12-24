@@ -172,16 +172,6 @@ reveals.forEach(el=>obs.observe(el));
   });
 })();
 
-(function(){
-  const bars = document.querySelectorAll('.edu-bar');
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if(e.isIntersecting){ e.target.classList.add('animated'); obs.unobserve(e.target); }
-    });
-  }, { threshold: 0.5 });
-  bars.forEach(b => obs.observe(b));
-})();
-
 // Hamburger menu
 (function(){
   const btn = document.getElementById('hamburger');
@@ -224,7 +214,7 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeCertModa
   var el = document.getElementById('typewriter');
   if (!el) return;
 
-  var roles = ['Data Engineer', 'BI Developer', 'ETL Specialist', 'Pipeline Builder'];
+  var roles = ['Data Analyst', 'BI Analyst', 'Data Engineer', 'Humanitarian Data Specialist'];
   var roleIdx = 0, charIdx = 0, deleting = false;
   var TYPE_MS = 85, DELETE_MS = 45, PAUSE_TYPED = 2000, PAUSE_DELETED = 350;
 
